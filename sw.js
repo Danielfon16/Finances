@@ -1,6 +1,6 @@
 // Offline support: always try the network first (so updates arrive), fall back to the saved copy when offline.
 // Your financial data is NOT stored here; it lives in the app's storage on your phone.
-const C = 'pfm-v1';
+const C = 'pfm-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', e => {
